@@ -1,0 +1,27 @@
+body {
+    background-color: rgb(240, 215, 239);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    color: darkblue;
+    font-size: 18px;
+}
+
+img {
+    max-width: 300px;
+    display: block;
+    margin: auto;
+    border: 3px solid black;
+}
+
+ul {
+  background-color: #cab0df;
+  padding: 20px 40px;
+  width: 200px;
+  margin: auto;
+}
